@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+     <button> 
+        <div onclick="abc(event)" id="d1">
+        <style>
+            #d1{
+            height:100px;
+            width:200px;
+            border-radius: 0px;
+            }
+        </style>
+     </div> 
+     </button>  
+    <br><br>
+    <button onclick="abc(event)" style="margin-left: 50px; background-color: yellow;" id="d2">ON</button>
+    <button onclick="abc(event)" style="background-color: yellow;" id="d3">OFF</button>
+    <script>
+        function abc(e){
+          var p=document.getElementById("d1");
+          var q=document.getElementById("d2");
+          var r=document.getElementById("d3");
+           var x=e.target;
+           if(x.innerText=="ON"){
+            r.style.backgroundColor="white";
+            q.style.backgroundColor="red";
+            p.style.backgroundColor="yellow"
+           }else if(x.innerText=="OFF") {
+            q.style.backgroundColor="white"
+            r.style.backgroundColor="red"
+            p.style.backgroundColor="white";
+           }
+        //    else{
+            // q.style.backgroundColor="white";
+            // r.style.backgroundColor="white";
+           }
+            
+    </script>
+</body>
+</html>

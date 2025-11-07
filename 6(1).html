@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="student.js"></script>
+</head>
+<body>
+    <ul id="d1"></ul>
+    <script>
+        for(var i=0;i<=students.length-1;i++){
+           var nli=document.createElement("li");
+
+        //    var nmli=document.createElement("li");
+           nli.innerText=students[i].name;
+        //    nli.style.listStyleType="circle";
+        //    nmli.appendChild(nmli);
+        
+           
+           var nul=document.createElement("ul");
+
+           var gul=document.createElement("li");
+           gul.innerText=students[i].gender;
+           nul.appendChild(gul);
+
+
+           var pul=document.createElement("li");
+           pul.innerText=students[i].place;
+           nul.appendChild(pul);
+
+           if(i==0||i==2||i==3||i==6){
+              nli.style.backgroundColor="pink";
+              nul.style.backgroundColor="pink";
+
+           }else{
+              nli.style.backgroundColor="skyblue";
+              nul.style.backgroundColor="skyblue";
+
+           }
+           document.getElementById("d1").appendChild(nli);
+           document.getElementById("d1").appendChild(nul);
+
+
+        }
+    </script>
+</body>
+</html>

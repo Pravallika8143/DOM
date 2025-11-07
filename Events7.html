@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>
+    <div id="d1" onclick="a(event) "><b>i am nothing</b></div>
+    <style>
+        #d1{
+            height:100px;
+            width:200px;
+            border-radius: 0px;
+        }
+    </style>
+    </div>
+    </button><br>
+    <button onclick="a(event)">True/False</button>
+    <script>
+        function a(e){
+            var x=document.getElementById("d1");
+            // var y=document.getElementById("d2");
+            var z=e.target;
+            if(x.innerText=="i am nothing"){
+                x.innerText="True";
+            }
+            else if(x.innerText=="False"){
+                x.innerText="True"
+            }
+            else{
+                x.innerText="False";
+            }
+
+        }
+    </script>
+</body> 
+</html>

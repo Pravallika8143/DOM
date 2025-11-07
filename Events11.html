@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="https://www.shutterstock.com/image-vector/modern-yellow-light-bulb-icon-260nw-1182498511.jpg" id="d1" style="width: 50px;"><br>
+    <button onclick="abc(event)">ON</button>
+    <script>
+        function abc(e){
+            var y=document.getElementById("d1");
+            x=e.target;
+            if(x.innerText=="ON"){
+                y.src="https://www.shutterstock.com/image-vector/modern-yellow-light-bulb-icon-260nw-1182498511.jpg";
+                x.innerText="OFF"
+            }else if(x.innerText=="OFF"){
+                y.src="https://previews.123rf.com/images/grgroup/grgroup1812/grgroup181203498/126982671-light-bulb-off-isolated-icon-vector-illustration-design.jpg"
+                x.innerText="ON"
+
+            }
+        }
+    </script>
+</body>
+</html>

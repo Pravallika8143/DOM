@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>
+        <div  id="d1">
+          <style>
+            #d1{
+            height:100px;
+            width:200px;
+            border-radius: 0px;
+            }
+          </style>
+        </div> 
+    </button><br><br>
+    <button onclick="abc(event)" style=" margin-left: 70px; background-color: yellow;" id="d2">Toggle</button>
+    <script>
+        var y=document.getElementById("d1");
+        function abc(e){
+            var x=e.target;
+            if(y.style.background===""){
+                y.style.backgroundColor="orange";
+            }
+            else if(y.style.backgroundColor==="orange"){
+                y.style.backgroundColor="white";
+            }else{
+                y.style.backgroundColor="orange";
+            }
+        }
+    </script>
+</body>
+</html>

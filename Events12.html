@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div id="d1" onmouseover="abc(event)">
+    <img src="https://images.unsplash.com/photo-1559023234-1e773470544f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YWlycGxhbmUlMjB0YWtpbmclMjBvZmZ8ZW58MHx8MHx8fDA%3D" style="width: 127px; margin-left: 50px;" >
+    <img src="https://bsmedia.business-standard.com/_media/bs/img/article/2024-08/07/full/1722995892-9811.jpg?im=FeatureCrop,size=(826,465)" style="width: 150px;" >
+    <img src="https://aerocorner.com/wp-content/uploads/2020/03/Delta-Air-Lines-McDonnell-Douglas-DC-9-50.jpg"  style="width: 113px;" >
+    </div>
+    <script>
+          function abc(e){
+            var x=document.getElementById("d1")
+            y=e.target;
+            if(y.src=="https://images.unsplash.com/photo-1559023234-1e773470544f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YWlycGxhbmUlMjB0YWtpbmclMjBvZmZ8ZW58MHx8MHx8fDA%3D"){
+                document.getElementById("d1").appendChild(x)
+            }
+          }
+    </script>
+</body>
+</html>

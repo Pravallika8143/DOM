@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h1 id="d1">Chapter1</h1>
+    <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sequi distinctio eaque consectetur qui dolorem quidem officia ipsum, labore fugit nisi, consequatur repellat tenetur ab quo, quia excepturi laborum! Reprehenderit, aliquid.
+    </p>
+    <h1 id="d2">Chapter2</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem maiores architecto laborum aut veritatis atque, doloremque et tenetur provident, deserunt perspiciatis similique ullam aperiam eligendi, esse unde itaque. Fugit, beatae?
+    </p>
+    <h1 id="d3">Chapter3</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque harum nisi vitae nobis nostrum corporis deleniti exercitationem sunt. Animi commodi praesentium quo iste sit molestiae sed asperiores tempora quia molestias.
+    </p> -->
+
+
+    <!-- <h1 id="d1" onclick="abc(event)">Chapter1</h1>
+    <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sequi distinctio eaque consectetur qui dolorem quidem officia ipsum, labore fugit nisi, consequatur repellat tenetur ab quo, quia excepturi laborum! Reprehenderit, aliquid.
+    </p>
+    <h1 id="d2">Chapter2</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem maiores architecto laborum aut veritatis atque, doloremque et tenetur provident, deserunt perspiciatis similique ullam aperiam eligendi, esse unde itaque. Fugit, beatae?
+    </p>
+    <h1 id="d3">Chapter3</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque harum nisi vitae nobis nostrum corporis deleniti exercitationem sunt. Animi commodi praesentium quo iste sit molestiae sed asperiores tempora quia molestias.
+    </p> -->
+    <style>
+        p{
+            display: none;
+        }
+    </style>
+
+    <h1 class="ch">Chapter1</h1>
+    <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sequi distinctio eaque consectetur qui dolorem quidem officia ipsum, labore fugit nisi, consequatur repellat tenetur ab quo, quia excepturi laborum! Reprehenderit, aliquid.
+    </p>
+    <h1 class="ch">Chapter2</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem maiores architecto laborum aut veritatis atque, doloremque et tenetur provident, deserunt perspiciatis similique ullam aperiam eligendi, esse unde itaque. Fugit, beatae?
+    </p>
+    <h1 class="ch">Chapter3</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque harum nisi vitae nobis nostrum corporis deleniti exercitationem sunt. Animi commodi praesentium quo iste sit molestiae sed asperiores tempora quia molestias.
+    </p>
+    <script>
+          //function abc(ev){
+             //console.log(ev.target.innerText);
+             //console.log(ev.target.nextElementSibling);
+             //ev.target.nextElementSibling.style.color='red';
+
+        // var ar=document.getElementsByClassName("ch");
+        // for(var i=0;i<=ar.length-1;i++){
+        //    ar[i].onclick=function(event){abc(event)}
+        // }
+        
+
+        document.querySelectorAll(".ch").forEach(function(el){
+            // el.onclick=function(event){abc(event)}
+            
+            el.addEventListener("click",function(event){
+                abc(event);
+            })
+        })
+
+
+        function abc(ev){    
+            ev.target.nextElementSibling.style.display='block';
+
+            }
+    </script>
+</body>
+</html>

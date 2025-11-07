@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="ob.js"></script>
+</head>
+<body>
+    <table border="1px" width="50%">
+        <thead>
+            <tr>
+                <th onclick="sort('name')">name</th>
+                <th onclick="sort('age')">age</th>
+                <th>gender</th>
+                <th>salary</th>
+                <th>city</th>
+                <th>image</th>
+            </tr>
+        </thead>
+        <tbody id="d1"></tbody>
+    </table>
+    <script> 
+     function genTable(){
+        document.getElementById("d1").innerHTML=""
+        for(var i=0;i<=ob.length-1;i++){
+            var ntr=document.createElement("tr");
+
+            var ntd=document.createElement("td");
+            ntd.innerText=ob[i].name;
+            ntr.appendChild(ntd);
+
+            var agetd=document.createElement("td");
+            agetd.innerText=ob[i].age;
+            ntr.appendChild(agetd);
+
+            var gentd=document.createElement("td");
+            gentd.innerText=ob[i].gender;
+            ntr.appendChild(gentd);
+
+            var saltd=document.createElement("td");
+            saltd.innerText=ob[i].salary;
+            ntr.appendChild(saltd);
+
+            var ctd=document.createElement("td");
+            ctd.innerText=ob[i].city;
+            ntr.appendChild(ctd);
+
+            var imgtd=document.createElement("td");
+            var imgtd1=document.createElement("img");
+            imgtd1.src=ob[i].image;
+            imgtd1.style.width="50px";
+            imgtd.appendChild(imgtd1);
+            ntr.appendChild(imgtd);
+            // nimg.appendChild(imgtd);=d
+            // ntr.appendChild(nimg);
+
+
+            document.getElementById("d1").appendChild(ntr);
+        }
+    }
+        genTable();
+
+        function sort(k){
+            ob.sort(function(s1,s2){
+                if(s1[k]>s2[k]){
+                    return 1;
+                }
+                else{
+                    return -1;
+                }
+            })
+            genTable();
+        }
+        // console.log(ob);
+    </script>
+</body>
+</html>

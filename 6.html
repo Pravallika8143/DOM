@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="student.js"></script>
+</head>
+<body>
+     <table border="1px" width="50%">
+        <thead>
+            <tr>
+                <th>name</th>
+                <th>gender</th>
+                <th>place</th>
+            </tr>
+        </thead> 
+        <tbody id="d1"></tbody>
+    </table>
+    <script>
+        for(var i=0;i<=students.length-1;i++){
+            var ntr=document.createElement("tr");
+
+            var nmtd=document.createElement("td");
+            nmtd.innerText=students[i].name;
+            ntr.appendChild(nmtd);
+
+            var gtd=document.createElement("td");
+            gtd.innerText=students[i].gender;
+            ntr.appendChild(gtd);
+
+            var ptd=document.createElement("td");
+            ptd.innerText=students[i].place;
+            ntr.appendChild(ptd);
+
+            document.getElementById("d1").appendChild(ntr);
+        }
+    </script>
+</body>
+</html>
